@@ -6,19 +6,19 @@ Results of benchmarks executed on [Travis-ci.org infrastruture](https://travis-c
 
 ### Main engines
 
-[![Java Template Engine Performance Comparison - template: reponse.xml](https://github.com/jycr/template-engine-benchmarks/jmh-result-benchmark-response.xml.png)](https://github.com/jycr/template-engine-benchmarks/wiki/jmh-result-benchmark-response.xml.png)
+[![Java Template Engine Performance Comparison - template: reponse.xml](https://raw.githubusercontent.com/wiki/jycr/template-engine-benchmarks/jmh-result-benchmark-response.xml.png)](https://raw.githubusercontent.com/wiki/jycr/template-engine-benchmarks/jmh-result-benchmark-response.xml.png)
 
 ### Other engines
 
-[![Other Java Template Engine Performance Comparison - template: reponse.xml](jmh-result-benchmark-response.xml-others.png)](jmh-result-benchmark-response.xml-others.png)
+[![Other Java Template Engine Performance Comparison - template: reponse.xml](https://raw.githubusercontent.com/wiki/jycr/template-engine-benchmarks/jmh-result-benchmark-response.xml-others.png)](https://raw.githubusercontent.com/wiki/jycr/template-engine-benchmarks/jmh-result-benchmark-response.xml-others.png)
 
 ## Template: `stocks.html`
 
 ### Main engines
 
-[![Java Template Engine Performance Comparison - template: reponse.xml](jmh-result-benchmark-stocks.html.png)](jmh-result-benchmark-stocks.html.png)
+[![Java Template Engine Performance Comparison - template: reponse.xml](https://raw.githubusercontent.com/wiki/jycr/template-engine-benchmarks/jmh-result-benchmark-stocks.html.png)](https://raw.githubusercontent.com/wiki/jycr/template-engine-benchmarks/jmh-result-benchmark-stocks.html.png)
 
 ### Other engines
 
-[![Other Java Template Engine Performance Comparison - template: reponse.xml](jmh-result-benchmark-stocks.html-others.png)](jmh-result-benchmark-stocks.html-others.png)
+[![Other Java Template Engine Performance Comparison - template: reponse.xml](https://raw.githubusercontent.com/wiki/jycr/template-engine-benchmarks/jmh-result-benchmark-stocks.html-others.png)](https://raw.githubusercontent.com/wiki/jycr/template-engine-benchmarks/jmh-result-benchmark-stocks.html-others.png)
 
