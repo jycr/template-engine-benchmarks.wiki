@@ -6,7 +6,7 @@ Results of benchmarks executed on [Travis-ci.org infrastruture](https://travis-c
 
 ### Main engines
 
-[![Java Template Engine Performance Comparison - template: reponse.xml](jmh-result-benchmark-response.xml.png)](https://github.com/jycr/template-engine-benchmarks/wiki/jmh-result-benchmark-response.xml.png)
+[![Java Template Engine Performance Comparison - template: reponse.xml](https://github.com/jycr/template-engine-benchmarks/jmh-result-benchmark-response.xml.png)](https://github.com/jycr/template-engine-benchmarks/wiki/jmh-result-benchmark-response.xml.png)
 
 ### Other engines
 
