@@ -8,19 +8,19 @@ NB: Lowest is better!
 
 ### Main engines
 
-[![Java Template Engine Performance Comparison - template: reponse.xml](https://raw.githubusercontent.com/wiki/jycr/template-engine-benchmarks/graph/jmh-result-benchmark-response.xml.svg)](https://raw.githubusercontent.com/wiki/jycr/template-engine-benchmarks/graph/jmh-result-benchmark-response.xml.svg)
+[![Java Template Engine Performance Comparison - template: reponse.xml](https://raw.githubusercontent.com/wiki/jycr/template-engine-benchmarks/graph/jmh-result-benchmark-response.xml.png)](https://raw.githubusercontent.com/wiki/jycr/template-engine-benchmarks/graph/jmh-result-benchmark-response.xml.png)
 
 ### Other engines
 
-[![Other Java Template Engine Performance Comparison - template: reponse.xml](https://raw.githubusercontent.com/wiki/jycr/template-engine-benchmarks/graph/jmh-result-benchmark-response.xml-others.svg)](https://raw.githubusercontent.com/wiki/jycr/template-engine-benchmarks/graph/jmh-result-benchmark-response.xml-others.svg)
+[![Other Java Template Engine Performance Comparison - template: reponse.xml](https://raw.githubusercontent.com/wiki/jycr/template-engine-benchmarks/graph/jmh-result-benchmark-response.xml-others.png)](https://raw.githubusercontent.com/wiki/jycr/template-engine-benchmarks/graph/jmh-result-benchmark-response.xml-others.png)
 
 ## Template: `stocks.html`
 
 ### Main engines
 
-[![Java Template Engine Performance Comparison - template: reponse.xml](https://raw.githubusercontent.com/wiki/jycr/template-engine-benchmarks/graph/jmh-result-benchmark-stocks.html.svg)](https://raw.githubusercontent.com/wiki/jycr/template-engine-benchmarks/graph/jmh-result-benchmark-stocks.html.svg)
+[![Java Template Engine Performance Comparison - template: reponse.xml](https://raw.githubusercontent.com/wiki/jycr/template-engine-benchmarks/graph/jmh-result-benchmark-stocks.html.png)](https://raw.githubusercontent.com/wiki/jycr/template-engine-benchmarks/graph/jmh-result-benchmark-stocks.html.png)
 
 ### Other engines
 
-[![Other Java Template Engine Performance Comparison - template: reponse.xml](https://raw.githubusercontent.com/wiki/jycr/template-engine-benchmarks/graph/jmh-result-benchmark-stocks.html-others.svg)](https://raw.githubusercontent.com/wiki/jycr/template-engine-benchmarks/graph/jmh-result-benchmark-stocks.html-others.svg)
+[![Other Java Template Engine Performance Comparison - template: reponse.xml](https://raw.githubusercontent.com/wiki/jycr/template-engine-benchmarks/graph/jmh-result-benchmark-stocks.html-others.png)](https://raw.githubusercontent.com/wiki/jycr/template-engine-benchmarks/graph/jmh-result-benchmark-stocks.html-others.png)
 
