@@ -1,19 +1,13 @@
 <?xml version="1.0" encoding="utf-8"  standalone="no"?>
-<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" 
  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg 
- width="600" height="480"
- viewBox="0 0 600 480"
+<svg width="600" height="480" viewBox="0 0 600 480"
  xmlns="http://www.w3.org/2000/svg"
  xmlns:xlink="http://www.w3.org/1999/xlink"
 >
 
-<title>Gnuplot</title>
-<desc>Produced by GNUPLOT 5.0 patchlevel 3 </desc>
+<desc>Produced by GNUPLOT 4.4 patchlevel 3 </desc>
 
-<g id="gnuplot_canvas">
-
-<rect x="0" y="0" width="600" height="480" fill="none"/>
 <defs>
 
 	<circle id='gpDot' r='0.5' stroke-width='0.5'/>
@@ -30,297 +24,263 @@
 	<use xlink:href='#gpPt9' id='gpPt10' fill='currentColor' stroke='none'/>
 	<use xlink:href='#gpPt3' id='gpPt11' stroke='currentColor' transform='rotate(45)'/>
 	<use xlink:href='#gpPt11' id='gpPt12' fill='currentColor' stroke='none'/>
-	<path id='gpPt13' stroke-width='0.244' stroke='currentColor' d='M0,1.330 L1.265,0.411 L0.782,-1.067 L-0.782,-1.076 L-1.265,0.411 z'/>
-	<use xlink:href='#gpPt13' id='gpPt14' fill='currentColor' stroke='none'/>
-	<filter id='textbox' filterUnits='objectBoundingBox' x='0' y='0' height='1' width='1'>
-	  <feFlood flood-color='white' flood-opacity='1' result='bgnd'/>
-	  <feComposite in='SourceGraphic' in2='bgnd' operator='atop'/>
-	</filter>
-	<filter id='greybox' filterUnits='objectBoundingBox' x='0' y='0' height='1' width='1'>
-	  <feFlood flood-color='lightgrey' flood-opacity='1' result='grey'/>
-	  <feComposite in='SourceGraphic' in2='grey' operator='atop'/>
-	</filter>
 </defs>
-<g fill="none" color="white" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+<g style="fill:none; color:white; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
 </g>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+<g style="fill:none; color:red; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
 </g>
-<g fill="none" color="black" stroke="rgb(128, 128, 128)" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
+<g style="fill:none; color:gray; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
+	<path  d='M89.5,374.8 L576.1,374.8 '></path>
 </g>
-<g fill="none" color="gray" stroke="currentColor" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
-	<path stroke='gray' stroke-dasharray='2,4' class="gridline"  d='M89.5,374.8 L576.1,374.8  '/></g>
-<g fill="none" color="gray" stroke="gray" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-</g>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-	<path stroke='rgb(128, 128, 128)'  d='M89.5,374.8 L97.7,374.8  '/>	<g transform="translate(81.8,378.9)" stroke="none" fill="rgb(128,128,128)" font-family="Arial" font-size="11.00"  text-anchor="end">
-		<text><tspan font-family="Arial" > 20000</tspan></text>
+<g style="fill:none; color:red; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
+	<path stroke='rgb(128, 128, 128)'  d='M89.5,374.8 L97.7,374.8 '></path>
+	<g transform="translate(81.8,378.9)" style="stroke:none; fill:rgb(128,128,128); font-family:Arial; font-size:11.00pt; text-anchor:end">
+		<text><tspan> 0</tspan>
+		</text>
 	</g>
 </g>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+<g style="fill:none; color:gray; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
+	<path  d='M89.5,328.3 L576.1,328.3 '></path>
 </g>
-<g fill="none" color="black" stroke="rgb(128, 128, 128)" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
-</g>
-<g fill="none" color="gray" stroke="currentColor" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
-	<path stroke='gray' stroke-dasharray='2,4' class="gridline"  d='M89.5,320.5 L576.1,320.5  '/></g>
-<g fill="none" color="gray" stroke="gray" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-</g>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-	<path stroke='rgb(128, 128, 128)'  d='M89.5,320.5 L97.7,320.5  '/>	<g transform="translate(81.8,324.6)" stroke="none" fill="rgb(128,128,128)" font-family="Arial" font-size="11.00"  text-anchor="end">
-		<text><tspan font-family="Arial" > 40000</tspan></text>
+<g style="fill:none; color:red; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
+	<path stroke='rgb(128, 128, 128)'  d='M89.5,328.3 L97.7,328.3 '></path>
+	<g transform="translate(81.8,332.4)" style="stroke:none; fill:rgb(128,128,128); font-family:Arial; font-size:11.00pt; text-anchor:end">
+		<text><tspan> 20000</tspan>
+		</text>
 	</g>
 </g>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+<g style="fill:none; color:gray; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
+	<path  d='M89.5,281.8 L576.1,281.8 '></path>
 </g>
-<g fill="none" color="black" stroke="rgb(128, 128, 128)" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
-</g>
-<g fill="none" color="gray" stroke="currentColor" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
-	<path stroke='gray' stroke-dasharray='2,4' class="gridline"  d='M89.5,266.3 L576.1,266.3  '/></g>
-<g fill="none" color="gray" stroke="gray" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-</g>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-	<path stroke='rgb(128, 128, 128)'  d='M89.5,266.3 L97.7,266.3  '/>	<g transform="translate(81.8,270.4)" stroke="none" fill="rgb(128,128,128)" font-family="Arial" font-size="11.00"  text-anchor="end">
-		<text><tspan font-family="Arial" > 60000</tspan></text>
+<g style="fill:none; color:red; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
+	<path stroke='rgb(128, 128, 128)'  d='M89.5,281.8 L97.7,281.8 '></path>
+	<g transform="translate(81.8,285.9)" style="stroke:none; fill:rgb(128,128,128); font-family:Arial; font-size:11.00pt; text-anchor:end">
+		<text><tspan> 40000</tspan>
+		</text>
 	</g>
 </g>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+<g style="fill:none; color:gray; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
+	<path  d='M89.5,235.3 L576.1,235.3 '></path>
 </g>
-<g fill="none" color="black" stroke="rgb(128, 128, 128)" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
-</g>
-<g fill="none" color="gray" stroke="currentColor" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
-	<path stroke='gray' stroke-dasharray='2,4' class="gridline"  d='M89.5,212.0 L576.1,212.0  '/></g>
-<g fill="none" color="gray" stroke="gray" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-</g>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-	<path stroke='rgb(128, 128, 128)'  d='M89.5,212.0 L97.7,212.0  '/>	<g transform="translate(81.8,216.1)" stroke="none" fill="rgb(128,128,128)" font-family="Arial" font-size="11.00"  text-anchor="end">
-		<text><tspan font-family="Arial" > 80000</tspan></text>
+<g style="fill:none; color:red; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
+	<path stroke='rgb(128, 128, 128)'  d='M89.5,235.3 L97.7,235.3 '></path>
+	<g transform="translate(81.8,239.4)" style="stroke:none; fill:rgb(128,128,128); font-family:Arial; font-size:11.00pt; text-anchor:end">
+		<text><tspan> 60000</tspan>
+		</text>
 	</g>
 </g>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+<g style="fill:none; color:gray; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
+	<path  d='M89.5,188.8 L576.1,188.8 '></path>
 </g>
-<g fill="none" color="black" stroke="rgb(128, 128, 128)" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
-</g>
-<g fill="none" color="gray" stroke="currentColor" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
-	<path stroke='gray' stroke-dasharray='2,4' class="gridline"  d='M89.5,157.8 L576.1,157.8  '/></g>
-<g fill="none" color="gray" stroke="gray" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-</g>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-	<path stroke='rgb(128, 128, 128)'  d='M89.5,157.8 L97.7,157.8  '/>	<g transform="translate(81.8,161.9)" stroke="none" fill="rgb(128,128,128)" font-family="Arial" font-size="11.00"  text-anchor="end">
-		<text><tspan font-family="Arial" > 100000</tspan></text>
+<g style="fill:none; color:red; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
+	<path stroke='rgb(128, 128, 128)'  d='M89.5,188.8 L97.7,188.8 '></path>
+	<g transform="translate(81.8,192.9)" style="stroke:none; fill:rgb(128,128,128); font-family:Arial; font-size:11.00pt; text-anchor:end">
+		<text><tspan> 80000</tspan>
+		</text>
 	</g>
 </g>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+<g style="fill:none; color:gray; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
+	<path  d='M89.5,142.3 L576.1,142.3 '></path>
 </g>
-<g fill="none" color="black" stroke="rgb(128, 128, 128)" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
-</g>
-<g fill="none" color="gray" stroke="currentColor" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
-	<path stroke='gray' stroke-dasharray='2,4' class="gridline"  d='M89.5,103.5 L576.1,103.5  '/></g>
-<g fill="none" color="gray" stroke="gray" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-</g>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-	<path stroke='rgb(128, 128, 128)'  d='M89.5,103.5 L97.7,103.5  '/>	<g transform="translate(81.8,107.6)" stroke="none" fill="rgb(128,128,128)" font-family="Arial" font-size="11.00"  text-anchor="end">
-		<text><tspan font-family="Arial" > 120000</tspan></text>
+<g style="fill:none; color:red; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
+	<path stroke='rgb(128, 128, 128)'  d='M89.5,142.3 L97.7,142.3 '></path>
+	<g transform="translate(81.8,146.4)" style="stroke:none; fill:rgb(128,128,128); font-family:Arial; font-size:11.00pt; text-anchor:end">
+		<text><tspan> 100000</tspan>
+		</text>
 	</g>
 </g>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+<g style="fill:none; color:gray; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
+	<path  d='M89.5,95.8 L576.1,95.8 '></path>
 </g>
-<g fill="none" color="black" stroke="rgb(128, 128, 128)" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
-</g>
-<g fill="none" color="gray" stroke="currentColor" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
-	<path stroke='gray' stroke-dasharray='2,4' class="gridline"  d='M89.5,49.3 L576.1,49.3  '/></g>
-<g fill="none" color="gray" stroke="gray" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-</g>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-	<path stroke='rgb(128, 128, 128)'  d='M89.5,49.3 L97.7,49.3  '/>	<g transform="translate(81.8,53.4)" stroke="none" fill="rgb(128,128,128)" font-family="Arial" font-size="11.00"  text-anchor="end">
-		<text><tspan font-family="Arial" > 140000</tspan></text>
+<g style="fill:none; color:red; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
+	<path stroke='rgb(128, 128, 128)'  d='M89.5,95.8 L97.7,95.8 '></path>
+	<g transform="translate(81.8,99.9)" style="stroke:none; fill:rgb(128,128,128); font-family:Arial; font-size:11.00pt; text-anchor:end">
+		<text><tspan> 120000</tspan>
+		</text>
 	</g>
 </g>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+<g style="fill:none; color:gray; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
+	<path  d='M89.5,49.3 L576.1,49.3 '></path>
 </g>
-<g fill="none" color="black" stroke="rgb(128, 128, 128)" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
-</g>
-<g fill="none" color="gray" stroke="currentColor" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
-	<path stroke='gray' stroke-dasharray='2,4' class="gridline"  d='M119.9,374.8 L119.9,49.3  '/></g>
-<g fill="none" color="gray" stroke="gray" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-</g>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-	<path stroke='rgb(128, 128, 128)'  d='M119.9,374.8 L119.9,366.6  '/>	<g transform="translate(124.0,382.5) rotate(40)" stroke="none" fill="rgb(128,128,128)" font-family="Arial" font-size="11.00"  text-anchor="start">
-		<text><tspan font-family="Arial" >JavaNative</tspan></text>
+<g style="fill:none; color:red; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
+	<path stroke='rgb(128, 128, 128)'  d='M89.5,49.3 L97.7,49.3 '></path>
+	<g transform="translate(81.8,53.4)" style="stroke:none; fill:rgb(128,128,128); font-family:Arial; font-size:11.00pt; text-anchor:end">
+		<text><tspan> 140000</tspan>
+		</text>
 	</g>
 </g>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+<g style="fill:none; color:gray; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
+	<path  d='M119.9,374.8 L119.9,49.3 '></path>
 </g>
-<g fill="none" color="black" stroke="rgb(128, 128, 128)" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
-</g>
-<g fill="none" color="gray" stroke="currentColor" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
-	<path stroke='gray' stroke-dasharray='2,4' class="gridline"  d='M180.7,374.8 L180.7,49.3  '/></g>
-<g fill="none" color="gray" stroke="gray" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-</g>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-	<path stroke='rgb(128, 128, 128)'  d='M180.7,374.8 L180.7,366.6  '/>	<g transform="translate(184.8,382.5) rotate(40)" stroke="none" fill="rgb(128,128,128)" font-family="Arial" font-size="11.00"  text-anchor="start">
-		<text><tspan font-family="Arial" >Freemarker</tspan></text>
+<g style="fill:none; color:red; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
+	<path stroke='rgb(128, 128, 128)'  d='M119.9,374.8 L119.9,366.6 '></path>
+	<g transform="translate(124.0,382.5) rotate(40)" style="stroke:none; fill:rgb(128,128,128); font-family:Arial; font-size:11.00pt; text-anchor:start">
+		<text><tspan>JavaNative</tspan>
+		</text>
 	</g>
 </g>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+<g style="fill:none; color:gray; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
+	<path  d='M180.7,374.8 L180.7,49.3 '></path>
 </g>
-<g fill="none" color="black" stroke="rgb(128, 128, 128)" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
-</g>
-<g fill="none" color="gray" stroke="currentColor" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
-	<path stroke='gray' stroke-dasharray='2,4' class="gridline"  d='M241.6,374.8 L241.6,49.3  '/></g>
-<g fill="none" color="gray" stroke="gray" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-</g>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-	<path stroke='rgb(128, 128, 128)'  d='M241.6,374.8 L241.6,366.6  '/>	<g transform="translate(245.7,382.5) rotate(40)" stroke="none" fill="rgb(128,128,128)" font-family="Arial" font-size="11.00"  text-anchor="start">
-		<text><tspan font-family="Arial" >GroovyTemplate</tspan></text>
+<g style="fill:none; color:red; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
+	<path stroke='rgb(128, 128, 128)'  d='M180.7,374.8 L180.7,366.6 '></path>
+	<g transform="translate(184.8,382.5) rotate(40)" style="stroke:none; fill:rgb(128,128,128); font-family:Arial; font-size:11.00pt; text-anchor:start">
+		<text><tspan>Freemarker</tspan>
+		</text>
 	</g>
 </g>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+<g style="fill:none; color:gray; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
+	<path  d='M241.6,374.8 L241.6,49.3 '></path>
 </g>
-<g fill="none" color="black" stroke="rgb(128, 128, 128)" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
-</g>
-<g fill="none" color="gray" stroke="currentColor" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
-	<path stroke='gray' stroke-dasharray='2,4' class="gridline"  d='M302.4,374.8 L302.4,49.3  '/></g>
-<g fill="none" color="gray" stroke="gray" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-</g>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-	<path stroke='rgb(128, 128, 128)'  d='M302.4,374.8 L302.4,366.6  '/>	<g transform="translate(306.5,382.5) rotate(40)" stroke="none" fill="rgb(128,128,128)" font-family="Arial" font-size="11.00"  text-anchor="start">
-		<text><tspan font-family="Arial" >Httl</tspan></text>
+<g style="fill:none; color:red; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
+	<path stroke='rgb(128, 128, 128)'  d='M241.6,374.8 L241.6,366.6 '></path>
+	<g transform="translate(245.7,382.5) rotate(40)" style="stroke:none; fill:rgb(128,128,128); font-family:Arial; font-size:11.00pt; text-anchor:start">
+		<text><tspan>GroovyTemplate</tspan>
+		</text>
 	</g>
 </g>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+<g style="fill:none; color:gray; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
+	<path  d='M302.4,374.8 L302.4,49.3 '></path>
 </g>
-<g fill="none" color="black" stroke="rgb(128, 128, 128)" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
-</g>
-<g fill="none" color="gray" stroke="currentColor" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
-	<path stroke='gray' stroke-dasharray='2,4' class="gridline"  d='M363.2,374.8 L363.2,49.3  '/></g>
-<g fill="none" color="gray" stroke="gray" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-</g>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-	<path stroke='rgb(128, 128, 128)'  d='M363.2,374.8 L363.2,366.6  '/>	<g transform="translate(367.3,382.5) rotate(40)" stroke="none" fill="rgb(128,128,128)" font-family="Arial" font-size="11.00"  text-anchor="start">
-		<text><tspan font-family="Arial" >Mustache</tspan></text>
+<g style="fill:none; color:red; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
+	<path stroke='rgb(128, 128, 128)'  d='M302.4,374.8 L302.4,366.6 '></path>
+	<g transform="translate(306.5,382.5) rotate(40)" style="stroke:none; fill:rgb(128,128,128); font-family:Arial; font-size:11.00pt; text-anchor:start">
+		<text><tspan>Httl</tspan>
+		</text>
 	</g>
 </g>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+<g style="fill:none; color:gray; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
+	<path  d='M363.2,374.8 L363.2,49.3 '></path>
 </g>
-<g fill="none" color="black" stroke="rgb(128, 128, 128)" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
-</g>
-<g fill="none" color="gray" stroke="currentColor" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
-	<path stroke='gray' stroke-dasharray='2,4' class="gridline"  d='M424.0,374.8 L424.0,49.3  '/></g>
-<g fill="none" color="gray" stroke="gray" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-</g>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-	<path stroke='rgb(128, 128, 128)'  d='M424.0,374.8 L424.0,366.6  '/>	<g transform="translate(428.1,382.5) rotate(40)" stroke="none" fill="rgb(128,128,128)" font-family="Arial" font-size="11.00"  text-anchor="start">
-		<text><tspan font-family="Arial" >Rocker</tspan></text>
+<g style="fill:none; color:red; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
+	<path stroke='rgb(128, 128, 128)'  d='M363.2,374.8 L363.2,366.6 '></path>
+	<g transform="translate(367.3,382.5) rotate(40)" style="stroke:none; fill:rgb(128,128,128); font-family:Arial; font-size:11.00pt; text-anchor:start">
+		<text><tspan>Mustache</tspan>
+		</text>
 	</g>
 </g>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+<g style="fill:none; color:gray; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
+	<path  d='M424.0,374.8 L424.0,49.3 '></path>
 </g>
-<g fill="none" color="black" stroke="rgb(128, 128, 128)" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
-</g>
-<g fill="none" color="gray" stroke="currentColor" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
-	<path stroke='gray' stroke-dasharray='2,4' class="gridline"  d='M484.9,374.8 L484.9,49.3  '/></g>
-<g fill="none" color="gray" stroke="gray" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-</g>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-	<path stroke='rgb(128, 128, 128)'  d='M484.9,374.8 L484.9,366.6  '/>	<g transform="translate(489.0,382.5) rotate(40)" stroke="none" fill="rgb(128,128,128)" font-family="Arial" font-size="11.00"  text-anchor="start">
-		<text><tspan font-family="Arial" >Twirl</tspan></text>
+<g style="fill:none; color:red; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
+	<path stroke='rgb(128, 128, 128)'  d='M424.0,374.8 L424.0,366.6 '></path>
+	<g transform="translate(428.1,382.5) rotate(40)" style="stroke:none; fill:rgb(128,128,128); font-family:Arial; font-size:11.00pt; text-anchor:start">
+		<text><tspan>Rocker</tspan>
+		</text>
 	</g>
 </g>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+<g style="fill:none; color:gray; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
+	<path  d='M484.9,374.8 L484.9,49.3 '></path>
 </g>
-<g fill="none" color="black" stroke="rgb(128, 128, 128)" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
-</g>
-<g fill="none" color="gray" stroke="currentColor" stroke-width="0.50" stroke-linecap="butt" stroke-linejoin="miter">
-	<path stroke='gray' stroke-dasharray='2,4' class="gridline"  d='M545.7,374.8 L545.7,49.3  '/></g>
-<g fill="none" color="gray" stroke="gray" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-</g>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-	<path stroke='rgb(128, 128, 128)'  d='M545.7,374.8 L545.7,366.6  '/>	<g transform="translate(549.8,382.5) rotate(40)" stroke="none" fill="rgb(128,128,128)" font-family="Arial" font-size="11.00"  text-anchor="start">
-		<text><tspan font-family="Arial" >Velocity</tspan></text>
+<g style="fill:none; color:red; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
+	<path stroke='rgb(128, 128, 128)'  d='M484.9,374.8 L484.9,366.6 '></path>
+	<g transform="translate(489.0,382.5) rotate(40)" style="stroke:none; fill:rgb(128,128,128); font-family:Arial; font-size:11.00pt; text-anchor:start">
+		<text><tspan>Twirl</tspan>
+		</text>
 	</g>
 </g>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+<g style="fill:none; color:gray; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
+	<path  d='M545.7,374.8 L545.7,49.3 '></path>
 </g>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-	<path stroke='rgb(128, 128, 128)'  d='M89.5,49.3 L89.5,374.8 L576.1,374.8 M576.1,49.3 M89.5,49.3  '/></g>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-	<g transform="translate(16.1,212.1) rotate(270)" stroke="none" fill="black" font-family="Arial" font-size="11.00"  text-anchor="middle">
-		<text><tspan font-family="Arial" >Template generation time (ns)</tspan></text>
+<g style="fill:none; color:red; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
+	<path stroke='rgb(128, 128, 128)'  d='M545.7,374.8 L545.7,366.6 '></path>
+	<g transform="translate(549.8,382.5) rotate(40)" style="stroke:none; fill:rgb(128,128,128); font-family:Arial; font-size:11.00pt; text-anchor:start">
+		<text><tspan>Velocity</tspan>
+		</text>
 	</g>
-</g>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-	<g transform="translate(332.8,472.7)" stroke="none" fill="black" font-family="Arial" font-size="11.00"  text-anchor="middle">
-		<text><tspan font-family="Arial" >Template Engine</tspan></text>
-	</g>
-</g>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-	<g transform="translate(332.8,28.8)" stroke="none" fill="black" font-family="Arial" font-size="11.00"  text-anchor="middle">
-		<text><tspan font-family="Arial" >Java Template Engine Performance Comparison (template "stocks.html")</tspan></text>
+	<path stroke='rgb(128, 128, 128)'  d='M89.5,49.3 L89.5,374.8 L576.1,374.8 M576.1,49.3 M89.5,49.3 '></path>
+	<g transform="translate(16.1,212.1) rotate(270)" style="stroke:none; fill:black; font-family:Arial; font-size:11.00pt; text-anchor:middle">
+		<text><tspan>Template generation time (ns)</tspan>
+		</text>
 	</g>
 </g>
-	<g id="gnuplot_plot_1" ><title>'benchmark-launcher/target/jmh-result-benchmark-stocks.html.csv' every ::1 using 0:5:xticlabels(stringcolumn(1))</title>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-	<g stroke='none' shape-rendering='crispEdges'>
-		<polygon fill = 'rgb( 26, 188, 156)' points = '92.5,374.8 147.4,374.8 147.4,357.0 92.5,357.0 '/>
+<g style="fill:none; color:black; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
+	<g transform="translate(332.8,472.7)" style="stroke:none; fill:black; font-family:Arial; font-size:11.00pt; text-anchor:middle">
+		<text><tspan>Template Engine</tspan>
+		</text>
 	</g>
-	<path stroke='rgb( 26, 188, 156)'  d='M92.5,374.8 L92.5,357.1 L147.3,357.1 L147.3,374.8 L92.5,374.8 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
-		<polygon fill = 'rgb( 26, 188, 156)' points = '153.4,374.8 208.2,374.8 208.2,77.0 153.4,77.0 '/>
-	</g>
-	<path stroke='rgb( 26, 188, 156)'  d='M153.4,374.8 L153.4,77.1 L208.1,77.1 L208.1,374.8 L153.4,374.8 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
-		<polygon fill = 'rgb( 26, 188, 156)' points = '214.2,374.8 269.0,374.8 269.0,244.7 214.2,244.7 '/>
-	</g>
-	<path stroke='rgb( 26, 188, 156)'  d='M214.2,374.8 L214.2,244.8 L268.9,244.8 L268.9,374.8 L214.2,374.8 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
-		<polygon fill = 'rgb( 26, 188, 156)' points = '275.0,374.8 329.9,374.8 329.9,346.2 275.0,346.2 '/>
-	</g>
-	<path stroke='rgb( 26, 188, 156)'  d='M275.0,374.8 L275.0,346.3 L329.8,346.3 L329.8,374.8 L275.0,374.8 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
-		<polygon fill = 'rgb( 26, 188, 156)' points = '335.8,374.8 390.7,374.8 390.7,94.0 335.8,94.0 '/>
-	</g>
-	<path stroke='rgb( 26, 188, 156)'  d='M335.8,374.8 L335.8,94.1 L390.6,94.1 L390.6,374.8 L335.8,374.8 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
-		<polygon fill = 'rgb( 26, 188, 156)' points = '396.7,374.8 451.5,374.8 451.5,343.0 396.7,343.0 '/>
-	</g>
-	<path stroke='rgb( 26, 188, 156)'  d='M396.7,374.8 L396.7,343.1 L451.4,343.1 L451.4,374.8 L396.7,374.8 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
-		<polygon fill = 'rgb( 26, 188, 156)' points = '457.5,374.8 512.3,374.8 512.3,162.8 457.5,162.8 '/>
-	</g>
-	<path stroke='rgb( 26, 188, 156)'  d='M457.5,374.8 L457.5,162.9 L512.2,162.9 L512.2,374.8 L457.5,374.8 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
-		<polygon fill = 'rgb( 26, 188, 156)' points = '518.3,374.8 573.2,374.8 573.2,133.8 518.3,133.8 '/>
-	</g>
-	<path stroke='rgb( 26, 188, 156)'  d='M518.3,374.8 L518.3,133.9 L573.1,133.9 L573.1,374.8 L518.3,374.8 Z  '/></g>
-	</g>
-	<g id="gnuplot_plot_2" ><title>'benchmark-launcher/target/jmh-result-benchmark-stocks.html.csv' every ::1 using 0:($5):(sprintf("%d",$5))</title>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-	<g transform="translate(119.9,361.2)" stroke="none" fill="black" font-family="Arial" font-size="11.00"  text-anchor="middle">
-		<text><tspan font-family="Arial" >26515</tspan></text>
-	</g>
-	<g transform="translate(180.7,81.2)" stroke="none" fill="black" font-family="Arial" font-size="11.00"  text-anchor="middle">
-		<text><tspan font-family="Arial" >129760</tspan></text>
-	</g>
-	<g transform="translate(241.6,248.9)" stroke="none" fill="black" font-family="Arial" font-size="11.00"  text-anchor="middle">
-		<text><tspan font-family="Arial" >67924</tspan></text>
-	</g>
-	<g transform="translate(302.4,350.4)" stroke="none" fill="black" font-family="Arial" font-size="11.00"  text-anchor="middle">
-		<text><tspan font-family="Arial" >30504</tspan></text>
-	</g>
-	<g transform="translate(363.2,98.2)" stroke="none" fill="black" font-family="Arial" font-size="11.00"  text-anchor="middle">
-		<text><tspan font-family="Arial" >123484</tspan></text>
-	</g>
-	<g transform="translate(424.0,347.2)" stroke="none" fill="black" font-family="Arial" font-size="11.00"  text-anchor="middle">
-		<text><tspan font-family="Arial" >31698</tspan></text>
-	</g>
-	<g transform="translate(484.9,167.0)" stroke="none" fill="black" font-family="Arial" font-size="11.00"  text-anchor="middle">
-		<text><tspan font-family="Arial" >98122</tspan></text>
-	</g>
-	<g transform="translate(545.7,138.0)" stroke="none" fill="black" font-family="Arial" font-size="11.00"  text-anchor="middle">
-		<text><tspan font-family="Arial" >108806</tspan></text>
+	<g transform="translate(332.8,28.8)" style="stroke:none; fill:black; font-family:Arial; font-size:11.00pt; text-anchor:middle">
+		<text><tspan>Java Template Engine Performance Comparison (template "stocks.html")</tspan>
+		</text>
 	</g>
 </g>
+<g style="fill:none; color:red; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
+</g>
+	<a xlink:title="Plot #1">
+<g style="fill:none; color:red; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
+	<g style = 'stroke:none; shape-rendering:crispEdges'>
+		<polygon fill = 'rgb( 26, 188, 156)' points = '92.5,374.8 147.4,374.8 147.4,328.8 92.5,328.8 '/>
 	</g>
-<g fill="none" color="white" stroke="black" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
+	<path stroke='rgb( 26, 188, 156)'  d='M92.5,374.8 L92.5,328.9 L147.3,328.9 L147.3,374.8 L92.5,374.8 Z '></path>
+	<g style = 'stroke:none; shape-rendering:crispEdges'>
+		<polygon fill = 'rgb( 26, 188, 156)' points = '153.4,374.8 208.2,374.8 208.2,78.1 153.4,78.1 '/>
+	</g>
+	<path stroke='rgb( 26, 188, 156)'  d='M153.4,374.8 L153.4,78.2 L208.1,78.2 L208.1,374.8 L153.4,374.8 Z '></path>
+	<g style = 'stroke:none; shape-rendering:crispEdges'>
+		<polygon fill = 'rgb( 26, 188, 156)' points = '214.2,374.8 269.0,374.8 269.0,232.3 214.2,232.3 '/>
+	</g>
+	<path stroke='rgb( 26, 188, 156)'  d='M214.2,374.8 L214.2,232.4 L268.9,232.4 L268.9,374.8 L214.2,374.8 Z '></path>
+	<g style = 'stroke:none; shape-rendering:crispEdges'>
+		<polygon fill = 'rgb( 26, 188, 156)' points = '275.0,374.8 329.9,374.8 329.9,309.2 275.0,309.2 '/>
+	</g>
+	<path stroke='rgb( 26, 188, 156)'  d='M275.0,374.8 L275.0,309.3 L329.8,309.3 L329.8,374.8 L275.0,374.8 Z '></path>
+	<g style = 'stroke:none; shape-rendering:crispEdges'>
+		<polygon fill = 'rgb( 26, 188, 156)' points = '335.8,374.8 390.7,374.8 390.7,168.0 335.8,168.0 '/>
+	</g>
+	<path stroke='rgb( 26, 188, 156)'  d='M335.8,374.8 L335.8,168.1 L390.6,168.1 L390.6,374.8 L335.8,374.8 Z '></path>
+	<g style = 'stroke:none; shape-rendering:crispEdges'>
+		<polygon fill = 'rgb( 26, 188, 156)' points = '396.7,374.8 451.5,374.8 451.5,328.0 396.7,328.0 '/>
+	</g>
+	<path stroke='rgb( 26, 188, 156)'  d='M396.7,374.8 L396.7,328.1 L451.4,328.1 L451.4,374.8 L396.7,374.8 Z '></path>
+	<g style = 'stroke:none; shape-rendering:crispEdges'>
+		<polygon fill = 'rgb( 26, 188, 156)' points = '457.5,374.8 512.3,374.8 512.3,198.1 457.5,198.1 '/>
+	</g>
+	<path stroke='rgb( 26, 188, 156)'  d='M457.5,374.8 L457.5,198.2 L512.2,198.2 L512.2,374.8 L457.5,374.8 Z '></path>
+	<g style = 'stroke:none; shape-rendering:crispEdges'>
+		<polygon fill = 'rgb( 26, 188, 156)' points = '518.3,374.8 573.2,374.8 573.2,232.2 518.3,232.2 '/>
+	</g>
+	<path stroke='rgb( 26, 188, 156)'  d='M518.3,374.8 L518.3,232.3 L573.1,232.3 L573.1,374.8 L518.3,374.8 Z '></path>
 </g>
-<g fill="none" color="black" stroke="currentColor" stroke-width="2.00" stroke-linecap="butt" stroke-linejoin="miter">
+	</a>
+	<a xlink:title="Plot #2">
+<g style="fill:none; color:green; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
 </g>
-<g fill="none" color="black" stroke="black" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
+<g style="fill:none; color:black; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
+	<g transform="translate(119.9,333.0)" style="stroke:none; fill:black; font-family:Arial; font-size:11.00pt; text-anchor:middle">
+		<text><tspan>19735</tspan>
+		</text>
+	</g>
+	<g transform="translate(180.7,82.3)" style="stroke:none; fill:black; font-family:Arial; font-size:11.00pt; text-anchor:middle">
+		<text><tspan>127574</tspan>
+		</text>
+	</g>
+	<g transform="translate(241.6,236.5)" style="stroke:none; fill:black; font-family:Arial; font-size:11.00pt; text-anchor:middle">
+		<text><tspan>61265</tspan>
+		</text>
+	</g>
+	<g transform="translate(302.4,313.4)" style="stroke:none; fill:black; font-family:Arial; font-size:11.00pt; text-anchor:middle">
+		<text><tspan>28160</tspan>
+		</text>
+	</g>
+	<g transform="translate(363.2,172.2)" style="stroke:none; fill:black; font-family:Arial; font-size:11.00pt; text-anchor:middle">
+		<text><tspan>88914</tspan>
+		</text>
+	</g>
+	<g transform="translate(424.0,332.2)" style="stroke:none; fill:black; font-family:Arial; font-size:11.00pt; text-anchor:middle">
+		<text><tspan>20088</tspan>
+		</text>
+	</g>
+	<g transform="translate(484.9,202.3)" style="stroke:none; fill:black; font-family:Arial; font-size:11.00pt; text-anchor:middle">
+		<text><tspan>75967</tspan>
+		</text>
+	</g>
+	<g transform="translate(545.7,236.4)" style="stroke:none; fill:black; font-family:Arial; font-size:11.00pt; text-anchor:middle">
+		<text><tspan>61290</tspan>
+		</text>
+	</g>
 </g>
-<g fill="none" color="black" stroke="currentColor" stroke-width="1.00" stroke-linecap="butt" stroke-linejoin="miter">
-</g>
+	</a>
+<g style="fill:none; color:red; stroke:currentColor; stroke-width:1.00; stroke-linecap:butt; stroke-linejoin:miter">
 </g>
 </svg>
 
