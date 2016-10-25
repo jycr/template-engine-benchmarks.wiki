@@ -2,7 +2,7 @@
 
 Results of benchmarks executed on [Travis-ci.org infrastruture](https://travis-ci.org/jycr/template-engine-benchmarks)
 
-Based on rev:c9d12e8 (2016-10-25 16:42:41 +0200)
+Based on rev:3c8e59b (2016-10-25 17:42:29 +0200)
 
 NB: Lowest is better!
 
